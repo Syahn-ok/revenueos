@@ -1,0 +1,13 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Leftover empty artifacts
+.dist/
+package-lock.json
+
+# Claude Code local settings (personal, not shared)
+.claude/settings.local.json
+
+# Env files — apps/web/.gitignore also covers this, but belt and suspenders
+.env*
